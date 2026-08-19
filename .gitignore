@@ -1,0 +1,32 @@
+# 忽略 Python 缓存
+__pycache__/
+*.pyc
+.DS_Store
+
+# 忽略临时和本地配置文件
+.vscode/
+.idea/
+.typing_capture_first_launch_notice
+
+# 忽略生成的报告和测试数据（防止仓库过大）
+report summary/
+*.csv
+*.xlsx
+!Processed Result Template.xlsx
+!Raw Data Points Template.xlsx
+!Combined Data Points Template.xlsx
+
+# Customer feedback media must not be published in the public repository
+WhatsApp Video*
+WhatsApp Image*
+
+# Local PDF render intermediates
+tmp/
+
+# Machine-specific calibration outputs and captured calibration frames
+camera_parameters/
+calibration/camera_parameters/
+frames/
+frames_pair/
+calibration/frames/
+calibration/frames_pair/
